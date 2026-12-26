@@ -1,0 +1,75 @@
+{
+  "last_sync": null,
+  "synced_docs": {
+    "08befab2-efb7-4a50-9280-c53239c6677c": {
+      "version": 3,
+      "path": "Remote-Cloud/reMarkable/Ruwais LNG/NMDC ZETAS/Notebook.pdf",
+      "hash": "9d3463fa",
+      "syncedAt": "2026-12-26T11:58:47.855Z",
+      "entryHash": "531c3048bb6f75131f088d5af105cc47f29e63fb6222dc563354a2f61c64a31b"
+    },
+    "0f75fb71-af7b-4fc4-a680-da968fe0a0da": {
+      "version": 3,
+      "path": "Remote-Cloud/reMarkable/Ruwais LNG/SP03/Issues.pdf",
+      "hash": "71910b01",
+      "syncedAt": "2026-12-26T11:58:48.760Z",
+      "entryHash": "7be44f40f19646c465d1077292b840786bcf63a02089cf9d2cfc74b4b1670f25"
+    },
+    "269fb0f6-e561-4425-a656-53aa0a5e39cd": {
+      "version": 4,
+      "path": "Remote-Cloud/reMarkable/Ruwais LNG/CPY meeting.pdf",
+      "hash": "d0d8c058",
+      "syncedAt": "2026-12-26T11:58:50.433Z",
+      "entryHash": "a48efd5d98df583e9d35078da33aa6ae045b65f40f31f7ea786a67696407c94b"
+    },
+    "3ca2e33b-3147-42a3-836f-297e1eaaea04": {
+      "version": 3,
+      "path": "Remote-Cloud/reMarkable/Ruwais LNG/SP03/Notebook 7.pdf",
+      "hash": "d62ff217",
+      "syncedAt": "2026-12-26T11:58:51.180Z",
+      "entryHash": "56f41faff8e1c69fd27b6f6adde7b6527c1c1abdc9531fd6bdca10f1db16e1f6"
+    },
+    "46c6874b-2c1e-41d0-abdc-f622fc0e88f1": {
+      "version": 4,
+      "path": "Remote-Cloud/reMarkable/Ruwais LNG/SP05/Notebook 8.pdf",
+      "hash": "03dc53ba",
+      "syncedAt": "2026-12-26T11:58:52.512Z",
+      "entryHash": "fd534b00bb79921f331787d69aac62fe7ce7a18c62326123941f0d10c1966003"
+    },
+    "47ebaa46-0fe7-4ac4-9ce2-5b9ef81e41a5": {
+      "version": 26,
+      "path": "Remote-Cloud/reMarkable/Ruwais LNG/SP03/Ajith meetings and discussions.pdf",
+      "hash": "03caf15f",
+      "syncedAt": "2026-12-26T11:59:01.104Z",
+      "entryHash": "602eee2976fa31d4de9ccea03d440fae3b445a80630e838a7128ae1914b28f84"
+    },
+    "4c23c444-6ca6-4cc2-822b-1044f2f7a293": {
+      "version": 3,
+      "path": "Remote-Cloud/reMarkable/Ruwais LNG/SP05/SP05 Issues.pdf",
+      "hash": "a26ed0c2",
+      "syncedAt": "2026-12-26T11:59:02.390Z",
+      "entryHash": "b0691526ffa02cad6733c8d70af6bb0f525ff23b0d04c88fa21b75271b711df0"
+    },
+    "5fda8b5f-df29-48d5-8fb1-e75965701952": {
+      "version": 24,
+      "path": "Remote-Cloud/reMarkable/Ruwais LNG/SP03/Note template.pdf",
+      "hash": "f5cd6466",
+      "syncedAt": "2026-12-26T11:59:09.013Z",
+      "entryHash": "79e9fbdb69d272123258462c0807a7054cf3845f0756c4546b1ace58c9f0c348"
+    },
+    "6ccc1276-d02e-4691-a40e-c3926e18ec48": {
+      "version": 4,
+      "path": "Remote-Cloud/reMarkable/Ruwais LNG/Temporary road check.pdf",
+      "hash": "6d9b6d9f",
+      "syncedAt": "2026-12-26T11:59:10.915Z",
+      "entryHash": "904807e1a3b30e38fb24f661ca1b29368ff9e407db1267b45267aa9f228db018"
+    },
+    "81a316ef-27fb-46d8-8ff4-6e77766d1d8b": {
+      "version": 12,
+      "path": "Remote-Cloud/reMarkable/Ruwais LNG/To-do list.pdf",
+      "hash": "eedaa0d4",
+      "syncedAt": "2026-12-26T11:59:18.727Z",
+      "entryHash": "12c010dd40c0288b711a93f57de405f035d502de7d57c46870610218c610d813"
+    }
+  }
+}
