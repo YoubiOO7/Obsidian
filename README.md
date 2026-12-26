@@ -1,2 +1,2 @@
 # Obsidian 
-cool edit 
+LETS SEE IF IT SYNCS NOW 
