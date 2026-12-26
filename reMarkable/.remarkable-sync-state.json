@@ -1,0 +1,26 @@
+{
+  "last_sync": null,
+  "synced_docs": {
+    "08befab2-efb7-4a50-9280-c53239c6677c": {
+      "version": 3,
+      "path": "reMarkable/Ruwais LNG/NMDC ZETAS/Notebook.pdf",
+      "hash": "9d3463fa",
+      "syncedAt": "2026-12-26T11:06:21.615Z",
+      "entryHash": "531c3048bb6f75131f088d5af105cc47f29e63fb6222dc563354a2f61c64a31b"
+    },
+    "0f75fb71-af7b-4fc4-a680-da968fe0a0da": {
+      "version": 3,
+      "path": "reMarkable/Ruwais LNG/SP03/Issues.pdf",
+      "hash": "71910b01",
+      "syncedAt": "2026-12-26T11:06:22.561Z",
+      "entryHash": "7be44f40f19646c465d1077292b840786bcf63a02089cf9d2cfc74b4b1670f25"
+    },
+    "1021d151-9d39-4b10-905a-affd3052c57b": {
+      "version": 4,
+      "path": "reMarkable/Books/The Diary of a CEO_ The 33 Laws of Business and Life - PDF Room.pdf.pdf",
+      "hash": "f41bc702",
+      "syncedAt": "2026-12-26T11:07:17.478Z",
+      "entryHash": "ac835a43991c965da659f6f3f83a8aff189c9b7e0adc256e5b9a18ceb0e423a5"
+    }
+  }
+}
